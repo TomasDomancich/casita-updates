@@ -1,7 +1,7 @@
 {
-  "versionCode": 7808,
-  "versionName": "1.0.7808",
-  "sha256": "3333b24d86295f45160f4010f75b9c9156049afad8b629607a68ed91ac84b9a5",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7808",
-  "notas": "Tickets de QA (tele + celu + GitHub), búsqueda en todas las apps, Sonando ahora se autoarregla el permiso, versionCode por minutos"
+  "versionCode": 7821,
+  "versionName": "1.0.7821",
+  "sha256": "6d8ea183409687457343582078f269ee861728a721c56c82adb4a1d0cd1d23b4",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7821",
+  "notas": "Sonando ahora: revisa la lista de permisos al arrancar y se agrega sola"
 }
