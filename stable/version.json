@@ -1,7 +1,7 @@
 {
-  "versionCode": 7835,
-  "versionName": "1.0.7835",
-  "sha256": "500c356446794f1ed83b974a73dd9bd6280255428d0232a2203ef138c0aa9ce0",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7835",
-  "notas": "Sonando ahora como tarjeta en la columna izquierda (antes quedaba tapada por la barra de apps)"
+  "versionCode": 7839,
+  "versionName": "1.0.7839",
+  "sha256": "1daa8752c621e9cde3a28c6430a215739ac0c389a63a24f707c1a53726383818",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7839",
+  "notas": "Sonando ahora: plan B leyendo dumpsys media_session por el adb local (la TCL no deja leer sesiones)"
 }
