@@ -1,7 +1,7 @@
 {
-  "versionCode": 7825,
-  "versionName": "1.0.7825",
-  "sha256": "5557b97215e9e52e841190d062f7499cfa7cb6f2b475474a3eaa2fc3d7e7dfad",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7825",
-  "notas": "Tickets: registra el teléfono que reporta y el nombre es obligatorio"
+  "versionCode": 7830,
+  "versionName": "1.0.7830",
+  "sha256": "53cfe07b225210abf6537f1c18524d60b6a0e55a9e229ee69e7cb293d81674da",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7830",
+  "notas": "Sonando ahora: reintenta el permiso mientras la Casita está visible; estado muestra el permiso"
 }
