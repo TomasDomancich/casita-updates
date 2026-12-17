@@ -1,7 +1,7 @@
 {
-  "versionCode": 7830,
-  "versionName": "1.0.7830",
-  "sha256": "53cfe07b225210abf6537f1c18524d60b6a0e55a9e229ee69e7cb293d81674da",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7830",
-  "notas": "Sonando ahora: reintenta el permiso mientras la Casita está visible; estado muestra el permiso"
+  "versionCode": 7835,
+  "versionName": "1.0.7835",
+  "sha256": "500c356446794f1ed83b974a73dd9bd6280255428d0232a2203ef138c0aa9ce0",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7835",
+  "notas": "Sonando ahora como tarjeta en la columna izquierda (antes quedaba tapada por la barra de apps)"
 }
