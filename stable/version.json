@@ -1,7 +1,7 @@
 {
-  "versionCode": 7846,
-  "versionName": "1.0.7846",
-  "sha256": "6aa3bf26e1573e8fd204be89233ca2e018771b84d90d7d5b09169f871a9a13b4",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7846",
-  "notas": "Ficha técnica de la tele de Cami"
+  "versionCode": 7896,
+  "versionName": "1.0.7896",
+  "sha256": "0f62d1ad36f47868b7997997044d3dc47102373f034b6ebe61834798a52bed74",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7896",
+  "notas": "Mantenimiento remoto por tareas en casita-tickets (informe de espacio, limpieza profunda reversible, desinstalar, etc.) + actualizaciones silenciosas por adb local"
 }
