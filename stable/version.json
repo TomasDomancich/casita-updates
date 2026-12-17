@@ -1,0 +1,7 @@
+{
+  "versionCode": 112,
+  "versionName": "1.0.112",
+  "sha256": "f1321d65d304ad3008f4ebe2edcea7b8c446d6f8d00352c64a078d670b00f50a",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=112",
+  "notas": "Workflow: solo cuenta los cierres de la Casita (no de otras apps del emulador)"
+}
