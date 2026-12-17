@@ -1,7 +1,7 @@
 {
-  "versionCode": 7839,
-  "versionName": "1.0.7839",
-  "sha256": "1daa8752c621e9cde3a28c6430a215739ac0c389a63a24f707c1a53726383818",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7839",
-  "notas": "Sonando ahora: plan B leyendo dumpsys media_session por el adb local (la TCL no deja leer sesiones)"
+  "versionCode": 7846,
+  "versionName": "1.0.7846",
+  "sha256": "6aa3bf26e1573e8fd204be89233ca2e018771b84d90d7d5b09169f871a9a13b4",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/casita-updates/main/stable/casita.apk?v=7846",
+  "notas": "Ficha técnica de la tele de Cami"
 }
